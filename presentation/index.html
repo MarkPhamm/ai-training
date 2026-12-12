@@ -5,57 +5,60 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI for Everyday Work</title>
 <style>
-  html, body { margin: 0; height: 100%; background: #1f2937; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  @font-face { font-family: hand; src: url(fonts/architects-daughter.woff2) format("woff2"); }
+  html, body { margin: 0; height: 100%; background: #e7e5e4; font-family: hand, system-ui, sans-serif; color: #111; }
   .deck { position: absolute; inset: 0; display: grid; place-items: center; }
-  .slide { display: none; width: 1280px; height: 720px; background: #fffdf8; box-sizing: border-box; padding: 48px 72px 40px;
+  .slide { display: none; width: 1280px; height: 720px; background: #fff; box-sizing: border-box; padding: 40px 64px 36px;
            flex-direction: column; transform-origin: center; position: absolute; }
   .slide.on { display: flex; }
-  .kicker { color: #0f766e; font-weight: 700; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; }
-  h1 { margin: 8px 0 16px; font-size: 48px; color: #1f2937; }
+  .slide { text-transform: lowercase; }
+  .kicker { color: #7c3aed; font-size: 24px; }
+  h1 { margin: 4px 0 12px; font-size: 52px; font-weight: 400; }
   .slide img { flex: 1; min-height: 0; object-fit: contain; }
   .center { justify-content: center; align-items: center; text-align: center; }
-  .center h1 { font-size: 72px; }
-  .sub { font-size: 28px; color: #4b5563; }
-  ol { font-size: 34px; line-height: 1.8; color: #1f2937; }
-  .note { font-size: 20px; color: #6b7280; }
-  .num { position: absolute; right: 28px; bottom: 18px; color: #9ca3af; font-size: 16px; }
-  .bar { position: fixed; left: 0; bottom: 0; height: 5px; background: #0f766e; transition: width .2s; }
+  .center h1 { font-size: 84px; background: linear-gradient(transparent 55%, rgba(124,58,237,.28) 55%); padding: 0 16px; }
+  .sub { font-size: 32px; color: #444; }
+  ol { font-size: 40px; line-height: 1.9; }
+  b { font-weight: 400; background: rgba(124,58,237,.28); padding: 0 6px; }
+  .note { font-size: 24px; color: #666; }
+  .num { position: absolute; right: 28px; bottom: 16px; color: #999; font-size: 18px; }
+  .bar { position: fixed; left: 0; bottom: 0; height: 5px; background: #7c3aed; transition: width .2s; }
 </style>
 </head>
 <body>
 <div class="deck">
-  <section class="slide center"><h1>AI for Everyday Work</h1><p class="sub">What AI is, how it works, and how to use Claude Pro</p></section>
+  <section class="slide center"><h1>ai for everyday work</h1><p class="sub">what ai is, how it works, and how to use claude pro</p></section>
 
-  <section class="slide"><div class="kicker">01 · What is AI</div><h1>AI, machine learning and LLMs</h1><img src="01-what-is-ai/ai-family.svg" alt="Nested circles: AI contains machine learning, which contains LLMs such as ChatGPT, Claude and Gemini"></section>
-  <section class="slide"><div class="kicker">01 · What is AI</div><h1>Rules vs examples</h1><img src="01-what-is-ai/rules-vs-examples.svg" alt="Old software follows hand-written rules; AI learns a pattern from many examples"></section>
+  <section class="slide"><div class="kicker">01 · What is AI</div><h1>AI, machine learning and LLMs</h1><img src="01-what-is-ai/ai-family.png" alt="Nested circles: AI contains machine learning, which contains LLMs such as ChatGPT, Claude and Gemini"></section>
+  <section class="slide"><div class="kicker">01 · What is AI</div><h1>Rules vs examples</h1><img src="01-what-is-ai/rules-vs-examples.png" alt="Old software follows hand-written rules; AI learns a pattern from many examples"></section>
 
-  <section class="slide"><div class="kicker">02 · LLMs</div><h1>An LLM predicts the next word</h1><img src="02-llms/next-word.svg" alt="'The cat sat on the' with likely next words: mat 62%, sofa 21%, floor 12%, moon 1%"></section>
-  <section class="slide"><div class="kicker">02 · LLMs</div><h1>The Chinese room</h1><img src="02-llms/chinese-room.svg" alt="A person who doesn't speak Chinese uses a rulebook to reply fluently to notes. Fluent is not the same as correct."></section>
+  <section class="slide"><div class="kicker">02 · LLMs</div><h1>An LLM predicts the next word</h1><img src="02-llms/next-word.png" alt="'The cat sat on the' with likely next words: mat 62%, sofa 21%, floor 12%, moon 1%"></section>
+  <section class="slide"><div class="kicker">02 · LLMs</div><h1>The Chinese room</h1><img src="02-llms/chinese-room.png" alt="A person who doesn't speak Chinese uses a rulebook to reply fluently to notes. Fluent is not the same as correct."></section>
 
-  <section class="slide"><div class="kicker">03 · Tokens</div><h1>Text is cut into tokens</h1><img src="03-tokens/tokens.svg" alt="'Please summarise this meeting.' split into 6 tokens. 100 tokens is about 75 English words."></section>
-  <section class="slide"><div class="kicker">03 · Tokens</div><h1>Tokens = brainpower</h1><img src="03-tokens/brainpower.svg" alt="A short question uses little brainpower; a 20-page report uses a lot"></section>
-  <section class="slide"><div class="kicker">03 · Tokens</div><h1>The context window</h1><img src="03-tokens/context-window.svg" alt="A desk holding instructions, the chat so far and your file; extra pages fall off when it is full"></section>
+  <section class="slide"><div class="kicker">03 · Tokens</div><h1>Text is cut into tokens</h1><img src="03-tokens/tokens.png" alt="'Please summarise this meeting.' split into 6 tokens. 100 tokens is about 75 English words."></section>
+  <section class="slide"><div class="kicker">03 · Tokens</div><h1>Tokens = brainpower</h1><img src="03-tokens/brainpower.png" alt="A short question uses little brainpower; a 20-page report uses a lot"></section>
+  <section class="slide"><div class="kicker">03 · Tokens</div><h1>The context window</h1><img src="03-tokens/context-window.png" alt="A desk holding instructions, the chat so far and your file; extra pages fall off when it is full"></section>
 
-  <section class="slide"><div class="kicker">04 · Different LLMs</div><h1>The big three</h1><img src="04-different-llms/llm-families.svg" alt="OpenAI: ChatGPT and Codex. Anthropic: Claude and Claude Code. Google: Gemini."></section>
+  <section class="slide"><div class="kicker">04 · Different LLMs</div><h1>The big three</h1><img src="04-different-llms/llm-families.png" alt="OpenAI: ChatGPT and Codex. Anthropic: Claude and Claude Code. Google: Gemini."></section>
 
-  <section class="slide"><div class="kicker">05 · Plans and limits</div><h1>Claude plans</h1><img src="05-plans-and-limits/plans.svg" alt="Plans from Free to Pro at $20 a month, Max or Ultra, and Team or Enterprise"></section>
-  <section class="slide"><div class="kicker">05 · Plans and limits</div><h1>Your brainpower budget</h1><img src="05-plans-and-limits/budget.svg" alt="Two tanks: one refills every 5 hours, one every week. Long chats, big files, bigger models and extended thinking drain them."></section>
+  <section class="slide"><div class="kicker">05 · Plans and limits</div><h1>Claude plans</h1><img src="05-plans-and-limits/plans.png" alt="Plans from Free to Pro at $20 a month, Max or Ultra, and Team or Enterprise"></section>
+  <section class="slide"><div class="kicker">05 · Plans and limits</div><h1>Your brainpower budget</h1><img src="05-plans-and-limits/budget.png" alt="Two tanks: one refills every 5 hours, one every week. Long chats, big files, bigger models and extended thinking drain them."></section>
   <section class="slide"><div class="kicker">05 · Plans and limits</div><h1>Let's subscribe to Pro</h1>
-    <ol><li>Go to <b>claude.ai</b> and sign in</li><li>Click <b>Upgrade</b> (or Settings → Billing)</li><li>Choose <b>Pro</b>, billed monthly: $20</li></ol>
+    <ol><li>Go to claude.ai and sign in</li><li>Click upgrade (or Settings → Billing)</li><li>Choose <b>Pro</b>, billed monthly: $20</li></ol>
     <p class="note">From here on, everything uses Claude Pro. Menu names can change.</p></section>
 
-  <section class="slide"><div class="kicker">06 · Models and effort</div><h1>Models are school levels</h1><img src="06-models-and-effort/school-levels.svg" alt="Haiku primary school, Sonnet high school, Opus college graduate, Fable PhD"></section>
-  <section class="slide"><div class="kicker">06 · Models and effort</div><h1>Effort: how hard Claude thinks</h1><img src="06-models-and-effort/effort.svg" alt="A dial from low effort for quick emails to high effort for tricky analysis"></section>
+  <section class="slide"><div class="kicker">06 · Models and effort</div><h1>Models are school levels</h1><img src="06-models-and-effort/school-levels.png" alt="Haiku primary school, Sonnet high school, Opus college graduate, Fable PhD"></section>
+  <section class="slide"><div class="kicker">06 · Models and effort</div><h1>Effort: how hard Claude thinks</h1><img src="06-models-and-effort/effort.png" alt="A dial from low effort for quick emails to high effort for tricky analysis"></section>
 
-  <section class="slide"><div class="kicker">07 · Working with files</div><h1>Drop in a file, get a result</h1><img src="07-working-with-files/files.svg" alt="PDF, Excel, CSV and photo files go into Claude and come out as a table you spot-check"></section>
+  <section class="slide"><div class="kicker">07 · Working with files</div><h1>Drop in a file, get a result</h1><img src="07-working-with-files/files.png" alt="PDF, Excel, CSV and photo files go into Claude and come out as a table you spot-check"></section>
 
-  <section class="slide"><div class="kicker">08 · Projects and memory</div><h1>Whiteboard vs handover note</h1><img src="08-projects-and-memory/whiteboard-note.svg" alt="A new chat is a clean whiteboard; a project and memory are a handover note Claude reads first"></section>
+  <section class="slide"><div class="kicker">08 · Projects and memory</div><h1>Whiteboard vs handover note</h1><img src="08-projects-and-memory/whiteboard-note.png" alt="A new chat is a clean whiteboard; a project and memory are a handover note Claude reads first"></section>
 
-  <section class="slide"><div class="kicker">09 · Skills</div><h1>Skills are recipe cards</h1><img src="09-skills/recipe-card.svg" alt="A recipe card for a weekly sales report with steps and rules"></section>
+  <section class="slide"><div class="kicker">09 · Skills</div><h1>Skills are recipe cards</h1><img src="09-skills/recipe-card.png" alt="A recipe card for a weekly sales report with steps and rules"></section>
 
-  <section class="slide"><div class="kicker">10 · Responsible use</div><h1>AI drafts, you decide</h1><img src="10-responsible-use/check.svg" alt="Claude drafts, you check facts, numbers and names, you decide. Never paste passwords or personal data."></section>
+  <section class="slide"><div class="kicker">10 · Responsible use</div><h1>AI drafts, you decide</h1><img src="10-responsible-use/check.png" alt="Claude drafts, you check facts, numbers and names, you decide. Never paste passwords or personal data."></section>
 
-  <section class="slide center"><h1>Questions?</h1><p class="sub">Try one real task from your week with Claude today.</p></section>
+  <section class="slide center"><h1>questions?</h1><p class="sub">try one real task from your week with claude today</p></section>
 </div>
 <div class="bar"></div>
 <script>

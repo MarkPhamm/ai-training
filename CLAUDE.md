@@ -24,7 +24,9 @@ This repo holds simple, practical training that teaches AI (mainly Claude) to pe
 - **Memory:** a chat is a fresh whiteboard; memory is a handover note for a stand-in colleague.
 
 ## Slide format
-- One idea per slide: a short title plus one clear illustration (SVG in the lesson folder).
+- One idea per slide: a short title plus one clear illustration (PNG in the lesson folder).
+- Every image and the deck follow the draw-like-me style: hand-drawn ink on white (rough.js), Architects Daughter handwriting, lowercase, one violet highlighter swipe (#7c3aed at 0.28) on the key point, at most one blue (#2f6fdb) accent, stick people only.
+- Drawings are code in `presentation/make_drawings.py`. Edit the drawing there and re-render; do not hand-edit PNGs.
 - Minimal text on slides. No long prompts or prose.
 - Illustrations use the core analogies above and made-up data.
 - Order: concepts first (AI, LLMs, tokens, different LLMs), then plans (participants subscribe to Claude Pro), then Claude features.

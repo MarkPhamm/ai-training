@@ -2,7 +2,9 @@
 
 Open [index.html](index.html) in a browser. Arrow keys, space or click to move. Add `#5` to the URL to jump to slide 5.
 
-Each folder holds the images for one lesson, so you can go deeper into a topic folder by folder.
+Each folder holds the hand-drawn images for one lesson, so you can go deeper into a topic folder by folder.
+
+To change a drawing, edit it in [make_drawings.py](make_drawings.py) and re-render (instructions at the top of the file).
 
 | # | Lesson | Slides |
 |---|--------|--------|
