@@ -18,7 +18,7 @@ To change a drawing, edit it in [make_drawings.py](make_drawings.py) and re-rend
 | 08 | Working with files | files in, table out |
 | 09 | Projects and memory | whiteboard vs handover note |
 | 10 | Skills | recipe card |
-| 11 | Responsible use | AI drafts, you decide |
+| 11 | Responsible use | abstraction (how much to hand to AI) · AI drafts, you decide |
 
 From lesson 05 on, participants use Claude Pro.
 

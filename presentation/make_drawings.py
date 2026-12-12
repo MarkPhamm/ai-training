@@ -301,6 +301,27 @@ items.forEach(([n,d,t],i)=>{const y=125+i*105; text(n,180,y,52,'start'); arrow([
 signature();
 """
 
+D['11-responsible-use/abstraction'] = """
+const sq=(x,y,n)=>{rect(x,y,60,60,{strokeWidth:2.6}); text(n,x+30,y+44,38);};
+// left: every step visible
+text('every step visible',300,150,42); [1,2,3,4,5].forEach((n,i)=>sq(118+i*76,200,String(n)));
+// middle: ai hides the middle, you own start and end
+text('you own start and end',1000,150,42); sq(818,200,'1'); sq(818+4*76,200,'5');
+rect(892,190,216,80,{fill:INK,fillStyle:'solid'}); text('ai',1000,245,44,'middle','#fff');
+// right: everything hidden
+text('all hidden',1700,150,42); rect(1518,190,364,80,{fill:INK,fillStyle:'solid'}); text('ai  ?',1700,245,44,'middle','#fff');
+// the scale
+text('more you',150,425,40,'start','#666'); text('more ai',1850,425,40,'end','#666');
+line(150,480,1850,480,{strokeWidth:3.6}); [300,1000,1700].forEach(x=>line(x,455,x,505,{strokeWidth:3.2}));
+highlight(720,545,560,300);
+text('aim here',1070,405,44,'start'); arrow([[1060,395],[1020,415],[1005,452]],{stroke:BLUE,strokeWidth:2.6});
+const cols=[[300,'do it all yourself',['+ you understand it','+ you control it','− slow']],
+            [1000,'ai drafts, you steer',['+ fast','+ you still understand','+ you add the value']],
+            [1700,'ai does it all',['+ fastest','− risky, you miss errors','− no value from you']]];
+cols.forEach(([x,h,ls])=>{text(h,x,610,52); ls.forEach((l,i)=>text(l,x,690+i*60,42));});
+signature();
+"""
+
 TPL_HEAD = ('<style>@font-face{font-family:hand;src:url(data:font/woff2;base64,' + font + ')}'
             'body{margin:0} svg{display:block;background:#fff} text{font-family:hand, sans-serif}</style>'
             '<svg id=s width=' + str(W) + ' height=' + str(H) + ' viewBox="0 0 ' + str(W) + ' ' + str(H) + '"></svg>'
