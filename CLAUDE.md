@@ -29,7 +29,7 @@ This repo holds simple, practical training that teaches AI (mainly Claude) to pe
 - Drawings are code in `presentation/make_drawings.py`. Edit the drawing there and re-render; do not hand-edit PNGs.
 - Minimal text on slides. No long prompts or prose.
 - Illustrations use the core analogies above and made-up data.
-- Order: concepts first (AI, LLMs, tokens, different LLMs), then plans (participants subscribe to Claude Pro), then Claude features.
+- Order: concepts first (AI, LLMs, tokens, different LLMs), then plans (participants subscribe to Claude Pro), then ways to use Claude (web, desktop, mobile, Claude Code, Claude in Chrome), then Claude features.
 
 ## Responsible AI rules
 - Use made-up people, companies and numbers in all demos. Never real customer, employee or student data.

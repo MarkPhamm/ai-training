@@ -13,11 +13,11 @@ To change a drawing, edit it in [make_drawings.py](make_drawings.py) and re-rend
 | 03 | Tokens | tokens · tokens = brainpower · context window |
 | 04 | Different LLMs | ChatGPT/Codex, Claude/Claude Code, Gemini |
 | 05 | Plans and limits | Claude plans · brainpower budget · subscribe to Pro |
-| 06 | Models and effort | school levels · effort dial |
-| 07 | Working with files | files in, table out |
-| 08 | Projects and memory | whiteboard vs handover note |
-| 09 | Skills | recipe card |
-| 10 | Responsible use | AI drafts, you decide |
+| 07 | Models and effort | school levels · effort dial |
+| 08 | Working with files | files in, table out |
+| 09 | Projects and memory | whiteboard vs handover note |
+| 10 | Skills | recipe card |
+| 11 | Responsible use | AI drafts, you decide |
 
 From lesson 05 on, participants use Claude Pro.
 

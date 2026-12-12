@@ -183,7 +183,7 @@ text('hit a limit? wait, or pick a smaller model',1000,920,50);
 signature();
 """
 
-D['06-models-and-effort/school-levels'] = """
+D['07-models-and-effort/school-levels'] = """
 highlight(570,505,400,370);
 const st=[['haiku','primary school','free + pro',660],['sonnet','high school','free + pro',520],['opus','college grad','pro',380],['fable','phd','pro + credits',240]];
 st.forEach(([n,l,p,y],i)=>{const x=200+i*380, cx=x+190; rect(x,y,380,860-y); text(n,cx,y-30,64); text(l,cx,y+80,42); text(p,cx,y+140,38,'middle','#666');});
@@ -192,7 +192,7 @@ text('pick the smallest level that does the job',1000,950,48);
 signature();
 """
 
-D['06-models-and-effort/effort'] = """
+D['07-models-and-effort/effort'] = """
 highlight(420,725,290,150);
 const pts=[]; for(let t=0;t<=12;t++){const a=Math.PI-Math.PI*t/12; pts.push([1000+420*Math.cos(a),700-420*Math.sin(a)]);}
 curve(pts,{strokeWidth:4});
@@ -205,7 +205,7 @@ text('more thinking: slower, uses budget faster',1000,960,48);
 signature();
 """
 
-D['07-working-with-files/files'] = """
+D['08-working-with-files/files'] = """
 ['pdf','excel','csv','photo'].forEach((s,i)=>{rect(80,150+i*180,200,130); text(s,180,235+i*180,50);});
 arrow([[300,500],[360,480],[430,500]]);
 ell(640,500,400,260); text('claude',640,515,66);
@@ -220,7 +220,7 @@ text('spot-check a few rows',1460,840,50);
 signature();
 """
 
-D['08-projects-and-memory/whiteboard-note'] = """
+D['09-projects-and-memory/whiteboard-note'] = """
 rect(120,180,640,440,{strokeWidth:6}); text('(empty)',440,420,46,'middle','#999');
 text('new chat',440,710,60); text('a clean whiteboard',440,780,44);
 highlight(1195,155,690,510);
@@ -232,7 +232,7 @@ text('project + memory',1540,730,60); text('claude reads it first',1540,800,44);
 signature();
 """
 
-D['09-skills/recipe-card'] = """
+D['10-skills/recipe-card'] = """
 highlight(470,140,1060,110);
 rect(450,120,1100,730);
 text('skill: weekly sales report',1000,220,64);
@@ -246,7 +246,7 @@ text('write it once',1000,940,56);
 signature();
 """
 
-D['10-responsible-use/check'] = """
+D['11-responsible-use/check'] = """
 highlight(175,320,380,65);
 rect(150,180,420,560); text('draft',360,250,52);
 text('q3 total: $12,400',190,365,42,'start');
@@ -260,6 +260,36 @@ arrow([[1230,450],[1310,420],[1390,450]]);
 curve([[1460,430],[1530,530],[1720,280]],{strokeWidth:9});
 text('you decide',1590,680,60);
 text('never paste passwords or personal data',1000,960,44);
+signature();
+"""
+
+D['06-ways-to-use-claude/claude-apps'] = """
+const cw=340, gap=32, x0=86;
+highlight(x0+3*(cw+gap)-12,690,2*cw+gap+24,80);
+const cards=[['web chat','in any browser','free + pro'],['desktop app','mac, windows','free + pro'],['mobile app','ios, android','free + pro'],['claude code','terminal, vs code','pro'],['claude in chrome','acts on web pages','pro']];
+cards.forEach(([n,sub,tag],i)=>{const x=x0+i*(cw+gap); rect(x,150,cw,500); text(n,x+cw/2,530,i==4?38:44); text(sub,x+cw/2,590,36,'middle','#444'); text(tag,x+cw/2,745,44);});
+let x=x0; // 1 web: browser window
+rect(x+40,200,260,190); line(x+40,240,x+300,240,{strokeWidth:2.4}); [0,1,2].forEach(k=>ell(x+65+k*25,220,12,12,{strokeWidth:2})); text('claude.ai',x+170,330,40);
+x=x0+cw+gap; // 2 desktop: laptop
+rect(x+65,200,210,150); add(rc.polygon([[x+40,360],[x+300,360],[x+320,395],[x+20,395]],O())); text('app',x+170,290,40);
+x=x0+2*(cw+gap); // 3 mobile: phone
+rect(x+120,180,100,210); rect(x+135,215,60,28,{strokeWidth:2}); rect(x+145,260,60,28,{strokeWidth:2}); rect(x+135,305,60,28,{strokeWidth:2}); line(x+155,370,x+185,370,{strokeWidth:2.4});
+x=x0+3*(cw+gap); // 4 claude code: terminal
+rect(x+40,200,260,190,{fill:INK,fillStyle:'solid'}); text('> claude',x+70,265,40,'start','#fff'); text('fix my script',x+70,320,30,'start','#ccc');
+x=x0+4*(cw+gap); // 5 chrome: browser + side panel
+rect(x+40,200,260,190); line(x+40,240,x+300,240,{strokeWidth:2.4}); rect(x+200,250,90,130,{strokeWidth:2.4}); text('claude',x+245,320,28);
+line(x+60,270,x+170,270,{strokeWidth:2}); line(x+60,300,x+150,300,{strokeWidth:2}); line(x+60,330,x+170,330,{strokeWidth:2});
+text('needs pro',x0+3*(cw+gap)+cw/2+90,840,46,'start');
+arrow([[x0+3*(cw+gap)+cw/2+75,825],[x0+3*(cw+gap)+cw/2+20,815],[x0+3*(cw+gap)+cw/2,780]],{stroke:BLUE,strokeWidth:2.6});
+text('one account, many doors',700,900,50);
+signature();
+"""
+
+D['06-ways-to-use-claude/which-one'] = """
+const rows=[['quick question on the go','mobile app'],['write, summarise, chat','web or desktop'],['work with files on your computer','desktop app'],['research and fill forms on websites','claude in chrome'],['build a tool, automate a folder','claude code']];
+highlight(1320,255,470,95);
+rows.forEach(([a,b],i)=>{const y=180+i*150; text(a,120,y,50,'start'); arrow([[1100,y-15],[1200,y-30],[1300,y-15]],{strokeWidth:2.4}); text(b,1340,y,56,'start');});
+text('start here',1870,210,42); arrow([[1860,225],[1850,280],[1765,310]],{stroke:BLUE,strokeWidth:2.6});
 signature();
 """
 
