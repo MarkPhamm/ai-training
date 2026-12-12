@@ -293,6 +293,14 @@ text('start here',1870,210,42); arrow([[1860,225],[1850,280],[1765,310]],{stroke
 signature();
 """
 
+D['06-ways-to-use-claude/app-sidebar'] = """
+const items=[['+ new','a blank chat','all plans'],['search','find old chats','all plans'],['projects','folder + background info','free: 5, pro'],['meetings','notes from your calls','team only'],['artifacts','docs and tools claude made','all plans'],['scheduled','runs a task on a timer','pro'],['explore','gallery of ready-made tools','team, beta'],['plugins','connect drive, slack, skills','all plans']];
+highlight(140,272,540,80);
+rect(120,50,580,900);
+items.forEach(([n,d,t],i)=>{const y=125+i*105; text(n,180,y,52,'start'); arrow([[730,y-15],[800,y-28],[870,y-15]],{strokeWidth:2.2}); text(d,900,y,46,'start'); text(t,1940,y,38,'end','#666');});
+signature();
+"""
+
 TPL_HEAD = ('<style>@font-face{font-family:hand;src:url(data:font/woff2;base64,' + font + ')}'
             'body{margin:0} svg{display:block;background:#fff} text{font-family:hand, sans-serif}</style>'
             '<svg id=s width=' + str(W) + ' height=' + str(H) + ' viewBox="0 0 ' + str(W) + ' ' + str(H) + '"></svg>'
