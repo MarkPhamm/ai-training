@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <g text-anchor="middle">
+    <text x="200" y="60" font-size="24" font-weight="700" fill="#1f2937">5-hour tank</text>
+    <rect x="130" y="80" width="140" height="220" rx="14" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+    <rect x="133" y="180" width="134" height="117" rx="11" fill="#0f766e"/>
+    <text x="200" y="335" font-size="18" fill="#4b5563">refills every 5 hours</text>
+    <text x="440" y="60" font-size="24" font-weight="700" fill="#1f2937">Weekly tank</text>
+    <rect x="370" y="80" width="140" height="220" rx="14" fill="#f3f4f6" stroke="#1f2937" stroke-width="3"/>
+    <rect x="373" y="120" width="134" height="177" rx="11" fill="#f59e0b"/>
+    <text x="440" y="335" font-size="18" fill="#4b5563">refills every week</text>
+  </g>
+  <g font-size="19" fill="#1f2937">
+    <text x="565" y="100" font-weight="700">What drains it</text>
+    <text x="565" y="140">&#8226; long chats</text>
+    <text x="565" y="175">&#8226; big files</text>
+    <text x="565" y="210">&#8226; bigger models</text>
+    <text x="565" y="245">&#8226; extended thinking</text>
+  </g>
+  <text x="400" y="410" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Hit a limit? Wait for the refill, or switch to a smaller model.</text>
+</svg>

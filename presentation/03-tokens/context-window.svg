@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect x="80" y="230" width="560" height="24" rx="4" fill="#a16207"/>
+  <rect x="110" y="254" width="18" height="140" fill="#a16207"/><rect x="592" y="254" width="18" height="140" fill="#a16207"/>
+  <g font-size="17" font-weight="600" text-anchor="middle">
+    <rect x="110" y="120" width="140" height="105" rx="6" fill="#fff" stroke="#1f2937" stroke-width="2"/><text x="180" y="168">Instructions</text>
+    <rect x="270" y="105" width="140" height="120" rx="6" fill="#fff" stroke="#1f2937" stroke-width="2"/><text x="340" y="160">Chat so far</text>
+    <rect x="430" y="125" width="140" height="100" rx="6" fill="#fff" stroke="#1f2937" stroke-width="2"/><text x="500" y="172">Your file</text>
+    <g transform="rotate(25 690 300)"><rect x="625" y="250" width="130" height="95" rx="6" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/><text x="690" y="295" fill="#b91c1c">Too much</text></g>
+  </g>
+  <text x="360" y="60" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">Context window = the desk</text>
+  <text x="360" y="430" text-anchor="middle" font-size="19" fill="#4b5563">Everything Claude can see at once. When the desk is full, things fall off.</text>
+</svg>

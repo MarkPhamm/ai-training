@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <text x="400" y="95" text-anchor="middle" font-size="34" fill="#1f2937">Please summarise this meeting.</text>
+  <text x="400" y="150" text-anchor="middle" font-size="30" fill="#0f766e">&#8595;</text>
+  <g font-size="26" font-weight="600" text-anchor="middle">
+    <rect x="70" y="185" width="120" height="56" rx="10" fill="#fde68a"/><text x="130" y="222">Please</text>
+    <rect x="200" y="185" width="110" height="56" rx="10" fill="#b9e0d9"/><text x="255" y="222">summ</text>
+    <rect x="320" y="185" width="100" height="56" rx="10" fill="#fbcfe8"/><text x="370" y="222">arise</text>
+    <rect x="430" y="185" width="85" height="56" rx="10" fill="#c7d2fe"/><text x="472" y="222">this</text>
+    <rect x="525" y="185" width="140" height="56" rx="10" fill="#fde68a"/><text x="595" y="222">meeting</text>
+    <rect x="675" y="185" width="50" height="56" rx="10" fill="#b9e0d9"/><text x="700" y="222">.</text>
+  </g>
+  <text x="400" y="310" text-anchor="middle" font-size="26" font-weight="700" fill="#1f2937">4 words = 6 tokens</text>
+  <text x="400" y="355" text-anchor="middle" font-size="20" fill="#4b5563">Rule of thumb: 100 tokens ≈ 75 English words</text>
+  <text x="400" y="390" text-anchor="middle" font-size="16" fill="#9ca3af">(illustration; the real split varies)</text>
+</svg>
