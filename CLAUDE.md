@@ -4,7 +4,8 @@
 This repo holds simple, practical training that teaches AI (mainly Claude) to people with little or no technical background. The goal is to cut repetitive manual work (emails, reports, spreadsheets, meeting notes) while people stay in charge of quality.
 
 ## Structure
-- `presentation/`: the general training. One folder per lesson (`NN-topic/README.md`). `presentation/README.md` is the agenda.
+- `presentation/index.html`: the slide deck. Slides are images plus a short title, not prose.
+- `presentation/NN-topic/`: the SVG images for one lesson. `presentation/README.md` lists the lessons.
 - `audiences/<audience>/`: briefs and examples for a specific audience. `audiences/teachers/BRIEF.md` is the Vietnamese teacher track.
 - General lessons stay audience-neutral. Put audience-specific examples in `audiences/`.
 
@@ -22,16 +23,13 @@ This repo holds simple, practical training that teaches AI (mainly Claude) to pe
 - **LLM = Chinese room:** a person following a huge rulebook replies fluently without understanding. Fluent is not the same as correct, so people check the work. A simple picture of prediction, not a scientific claim.
 - **Memory:** a chat is a fresh whiteboard; memory is a handover note for a stand-in colleague.
 
-## Lesson format
-1. The problem (a familiar, time-consuming task)
-2. The solution (how Claude helps)
-3. Steps
-4. Real example
-5. Copyable prompt
-6. Expected result
-7. Practice exercise
-
-Compare manual work vs Claude with realistic timings that include the time to check the result.
+## Slide format
+- One idea per slide: a short title plus one clear illustration (PNG in the lesson folder).
+- Every image and the deck follow the draw-like-me style: hand-drawn ink on white (rough.js), Architects Daughter handwriting, lowercase, one violet highlighter swipe (#7c3aed at 0.28) on the key point, at most one blue (#2f6fdb) accent, stick people only.
+- Drawings are code in `presentation/make_drawings.py`. Edit the drawing there and re-render; do not hand-edit PNGs.
+- Minimal text on slides. No long prompts or prose.
+- Illustrations use the core analogies above and made-up data.
+- Order: concepts first (AI, LLMs, tokens, different LLMs), then plans (participants subscribe to Claude Pro), then ways to use Claude (web, desktop, mobile, Claude Code, Claude in Chrome), then Claude features.
 
 ## Responsible AI rules
 - Use made-up people, companies and numbers in all demos. Never real customer, employee or student data.
@@ -39,4 +37,4 @@ Compare manual work vs Claude with realistic timings that include the time to ch
 - AI drafts, the person decides.
 
 ## Keep current
-Verify against Anthropic's current pages (claude.com/pricing, the models overview) before using model names, plan names, limits or reset periods. Do not hard-code prices or version numbers in materials.
+Verify against Anthropic's current pages (claude.com/pricing, the models overview) before using model names, plan names, limits or reset periods. Do not hard-code prices or version numbers, except the Claude Pro monthly price in lesson 05 (participants subscribe there). Re-check it before each session.
